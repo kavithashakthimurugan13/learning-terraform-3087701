@@ -84,7 +84,7 @@ module "blog_alb" {
   vpc_id  = module.blog_vpc.vpc_id
   subnets = module.blog_vpc.public_subnets
 
-  vpc_security_group_ids = [module.blog.id]
+  security_groups_ids = [module.blog.id]
 
   listeners = {
     log_http = {
