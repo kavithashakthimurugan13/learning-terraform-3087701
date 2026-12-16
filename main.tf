@@ -76,7 +76,7 @@ module "blog_sg" {
     https = {
       from_port   = 443
       ip_protocol = "tcp"
-      cidr_ipv4   = "10.0.0.0/0"
+      cidr_ipv4   = "0.0.0.0/0"
       description = "HTTPS from internal"
     }
     self-all = {
