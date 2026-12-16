@@ -13,7 +13,7 @@ data "aws_ami" "app_ami" {
   }
 }
 
-data "awc_vpc" "default" {
+data "aws_vpc" "default" {
   default = true
 }
 
