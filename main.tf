@@ -37,7 +37,7 @@ resource "aws_instance" "blog" {
 
   vpc_security_group_ids = [module.blog.id]
 
-  public_subnets = module.blog_vpc.public_subnets[0]
+  subnet_id = module.blog_vpc.public_subnets[0]
 
   tags = {
     Name = "HelloWorld"
