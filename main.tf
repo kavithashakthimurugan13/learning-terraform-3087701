@@ -49,7 +49,6 @@ module "blog" {
 
   name        = "example"
   description = "Example security group"
-  version     = "4.13.0"
   vpc_id      = module.blog_vpc.vpc_id
 
   ingress_rules = {
