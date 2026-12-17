@@ -10,8 +10,6 @@ variable "ami_filter" {
    })
   default = {
     name   = "name"
-    values = ["al2023-ami-2023.*-x86_64"]
-    owner = "amazon"
 }
 }
 
