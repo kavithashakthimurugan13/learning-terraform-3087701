@@ -7,7 +7,6 @@ variable "ami_filter" {
   description = "name filter for AMI"
   type = object({
     name = string
-    owner = string
    })
   default = {
     name   = "name"

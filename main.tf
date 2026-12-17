@@ -1,6 +1,6 @@
 data "aws_ami" "app_ami" {
   most_recent = true
-  owners      = [var.ami_filter.owner]
+  owners      = "amazon"
 
   filter {
     name   = "name"
